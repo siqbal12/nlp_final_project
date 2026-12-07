@@ -1,6 +1,6 @@
 # NLP Final Project (Isabella, Yen, Mike, and Suhaib)
 
-This is the codebase for our NLP Final Project, which focuses on identifying if daily news headlines from Benzinga can help predict the sign of the next week return for a set of 50 stocks. The code is organized in 5 folders (representing the consecutive work of the 4 team members with Isabella doing Stage 0 & 1, which is how we split the work), which are explained at a high-level below. We have added additional markdown files within each of the folders for a more in-depth review of each person's work.
+This repository contains the code for our NLP in Finance final project, which investigates whether financial-news headlines can help predict next-week stock-return direction for a fixed universe of 50 U.S. companies. The code is organized into four team-member folders covering data preparation, FinBERT sentiment analysis, topic modeling, and supervised prediction. Each folder contains documentation describing its implementation and outputs.
 
 ### Stage 1 (Initial Data Processing)
 
