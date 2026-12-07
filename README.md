@@ -4,7 +4,23 @@ This is the codebase for our NLP Final Project, which focuses on identifying if 
 
 ### Stage 1 (Initial Data Processing)
 
-Need to add this
+- Inputs:
+  - CRSP data via WRDS (December 2020 market capitalization and company identifiers)
+  - Yahoo Finance (historical adjusted stock and SPY prices)
+  - Alpaca Historical News API (financial-news headlines and associated stock symbols)
+
+- Main IPYNB: Data_Download_and_Preparation_Updated.ipynb
+  - This notebook selects a fixed universe of 50 large U.S. companies using December 2020 market capitalizations, retrieves historical stock prices and financial-news headlines, and performs data cleaning, ticker mapping, and duplicate removal. News is aligned to weekly prediction cutoffs to prevent look-ahead bias. The notebook then constructs weekly stock returns, news-activity features, and three binary next-week return targets: absolute return, SPY-relative return, and equal-weighted universe-relative return.
+
+- Shared Utilities: helper_utils.py
+  - Provides `get_quarterly_splits()` for quarterly expanding-window training, validation, and testing, and `evaluate_predictions()` for standardized classification metrics. The file is also available at the repository root for use by other team members.
+
+- Outputs:
+  - company_universe_top50_2020.csv
+  - weekly_stock_panel.csv
+  - article_news.csv.gz
+
+The final dataset contains 50 companies, 299 feature weeks, and 14,950 company-week observations, linked to 257,939 company–article associations. Additional implementation details and reproduction instructions are provided in the Member 1 folder's README.
 
 
 ### Stage 2 (Additional Data and FinBERT)
