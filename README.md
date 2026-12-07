@@ -1,6 +1,6 @@
 # NLP Final Project (Isabella, Yen, Mike, and Suhaib)
 
-This repository contains the code for our NLP in Finance final project, which investigates whether financial-news headlines can help predict next-week stock-return direction for a fixed universe of 50 U.S. companies. The code is organized into four team-member folders covering data preparation, FinBERT sentiment analysis, topic modeling, and supervised prediction. Each folder contains documentation describing its implementation and outputs.
+This repository contains the code for our NLP in Finance final project, which investigates whether financial-news headlines can help predict next-week stock-return direction for a fixed universe of 50 U.S. companies. The code is organized into four team-member folders covering data preparation, FinBERT sentiment analysis, topic modeling, and supervised prediction.
 
 ### Stage 1 (Initial Data Processing)
 
