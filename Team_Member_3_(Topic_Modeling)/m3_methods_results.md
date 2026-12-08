@@ -1,5 +1,7 @@
 # M3 Topic Models: Methods, Results, and Discussion
 
+*Note: The explanations, code debugging, and md file written are assisted by AI, but the analysis pipeline is designed by ourselves.* 
+
 ## Methods
 
 The project asks whether headline topics add information about next-week stock-return direction alongside sentiment and historical Fama–French factors. A headline about an earnings surprise and one about a product launch can convey similar sentiment through different events. A topic representation keeps some of that distinction for the supervised comparison.
