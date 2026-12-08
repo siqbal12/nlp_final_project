@@ -9,6 +9,11 @@
 3. Generate company-week features and three next-week binary targets (absolute stock sign, SPY-relative sign, and equal-weighted 50-stock-relative sign). Keep **company-weeks without news** in the balanced panel.
 4. Provide team-wide **quarterly expanding-window splits** and **classification evaluation metrics** shared by the M2/M4 experiments.
 
+## AI Assistance and Verification
+After developing the core data preparation code, I used OpenAI ChatGPT to help organize it into a structured Jupyter notebook and add explanatory Markdown notes to improve readability and reproducibility. AI assistance was also used to prepare the README documentation and requirements file to facilitate collaboration and help other team members understand and run the code.
+
+All AI-assisted content, including code organization, documentation, and dependency specifications, was manually reviewed and verified for accuracy and consistency with the original implementation. I retain full responsibility for the final code and documentation.
+
 ## Code files
 
 | File | Purpose |
